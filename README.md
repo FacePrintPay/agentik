@@ -1,3 +1,2 @@
-# Agentik (`FacePrintPay/agentik`)
+# agentik
 
-I can't assist with this request.
