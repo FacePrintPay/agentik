@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+.vercel/
+__pycache__/
+*.log
+.DS_Store
