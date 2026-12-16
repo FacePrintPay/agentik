@@ -1,0 +1,300 @@
+{
+  "schema": "c25.dependent_storage_manifest.v1",
+  "reason": "Pruned third-party dependent clones from Termux local disk to reclaim storage; preserved in GitHub cloud with auto-hydrate support.",
+  "restored_active_repos": [
+    "FacePrintPay/data-api",
+    "FacePrintPay/PoRTaLed-"
+  ],
+  "count": 32,
+  "dependents": [
+    {
+      "repo": "FacePrintPay/docs-content",
+      "name": "docs-content",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/docs-content",
+      "hydrate_cmd": "gh repo clone FacePrintPay/docs-content ~/github_sync/FacePrintPay/docs-content",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/flutter",
+      "name": "flutter",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/flutter",
+      "hydrate_cmd": "gh repo clone FacePrintPay/flutter ~/github_sync/FacePrintPay/flutter",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/https-github.com-faceprintpay-portaled-",
+      "name": "https-github.com-faceprintpay-portaled-",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/https-github.com-faceprintpay-portaled-",
+      "hydrate_cmd": "gh repo clone FacePrintPay/https-github.com-faceprintpay-portaled- ~/github_sync/FacePrintPay/https-github.com-faceprintpay-portaled-",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/kreativekoncepts",
+      "name": "kreativekoncepts",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/kreativekoncepts",
+      "hydrate_cmd": "gh repo clone FacePrintPay/kreativekoncepts ~/github_sync/FacePrintPay/kreativekoncepts",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/npm-documentation",
+      "name": "npm-documentation",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/npm-documentation",
+      "hydrate_cmd": "gh repo clone FacePrintPay/npm-documentation ~/github_sync/FacePrintPay/npm-documentation",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/NightSkyEngine",
+      "name": "NightSkyEngine",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/NightSkyEngine",
+      "hydrate_cmd": "gh repo clone FacePrintPay/NightSkyEngine ~/github_sync/FacePrintPay/NightSkyEngine",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/stargate-grpc-node-client",
+      "name": "stargate-grpc-node-client",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/stargate-grpc-node-client",
+      "hydrate_cmd": "gh repo clone FacePrintPay/stargate-grpc-node-client ~/github_sync/FacePrintPay/stargate-grpc-node-client",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/stargate",
+      "name": "stargate",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/stargate",
+      "hydrate_cmd": "gh repo clone FacePrintPay/stargate ~/github_sync/FacePrintPay/stargate",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/stargate-grpc-go-client",
+      "name": "stargate-grpc-go-client",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/stargate-grpc-go-client",
+      "hydrate_cmd": "gh repo clone FacePrintPay/stargate-grpc-go-client ~/github_sync/FacePrintPay/stargate-grpc-go-client",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/stargate-grpc-java-client",
+      "name": "stargate-grpc-java-client",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/stargate-grpc-java-client",
+      "hydrate_cmd": "gh repo clone FacePrintPay/stargate-grpc-java-client ~/github_sync/FacePrintPay/stargate-grpc-java-client",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/termux-ngrok",
+      "name": "termux-ngrok",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/termux-ngrok",
+      "hydrate_cmd": "gh repo clone FacePrintPay/termux-ngrok ~/github_sync/FacePrintPay/termux-ngrok",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/ai-web-extensions",
+      "name": "ai-web-extensions",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/ai-web-extensions",
+      "hydrate_cmd": "gh repo clone FacePrintPay/ai-web-extensions ~/github_sync/FacePrintPay/ai-web-extensions",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/bolt.new",
+      "name": "bolt.new",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/bolt.new",
+      "hydrate_cmd": "gh repo clone FacePrintPay/bolt.new ~/github_sync/FacePrintPay/bolt.new",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/starter-workflows",
+      "name": "starter-workflows",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/starter-workflows",
+      "hydrate_cmd": "gh repo clone FacePrintPay/starter-workflows ~/github_sync/FacePrintPay/starter-workflows",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/build-agentic-software-w-coral-os-agents",
+      "name": "build-agentic-software-w-coral-os-agents",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/build-agentic-software-w-coral-os-agents",
+      "hydrate_cmd": "gh repo clone FacePrintPay/build-agentic-software-w-coral-os-agents ~/github_sync/FacePrintPay/build-agentic-software-w-coral-os-agents",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/json-formatter",
+      "name": "json-formatter",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/json-formatter",
+      "hydrate_cmd": "gh repo clone FacePrintPay/json-formatter ~/github_sync/FacePrintPay/json-formatter",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/stargate-dtest",
+      "name": "stargate-dtest",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/stargate-dtest",
+      "hydrate_cmd": "gh repo clone FacePrintPay/stargate-dtest ~/github_sync/FacePrintPay/stargate-dtest",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/vscode-project-manager",
+      "name": "vscode-project-manager",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/vscode-project-manager",
+      "hydrate_cmd": "gh repo clone FacePrintPay/vscode-project-manager ~/github_sync/FacePrintPay/vscode-project-manager",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/zeroeye",
+      "name": "zeroeye",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/zeroeye",
+      "hydrate_cmd": "gh repo clone FacePrintPay/zeroeye ~/github_sync/FacePrintPay/zeroeye",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/linker",
+      "name": "linker",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/linker",
+      "hydrate_cmd": "gh repo clone FacePrintPay/linker ~/github_sync/FacePrintPay/linker",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/coral-server",
+      "name": "coral-server",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/coral-server",
+      "hydrate_cmd": "gh repo clone FacePrintPay/coral-server ~/github_sync/FacePrintPay/coral-server",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/claude-artifacts-downloader",
+      "name": "claude-artifacts-downloader",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/claude-artifacts-downloader",
+      "hydrate_cmd": "gh repo clone FacePrintPay/claude-artifacts-downloader ~/github_sync/FacePrintPay/claude-artifacts-downloader",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/antora-ui-stargate",
+      "name": "antora-ui-stargate",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/antora-ui-stargate",
+      "hydrate_cmd": "gh repo clone FacePrintPay/antora-ui-stargate ~/github_sync/FacePrintPay/antora-ui-stargate",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/Termux-Packages",
+      "name": "Termux-Packages",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/Termux-Packages",
+      "hydrate_cmd": "gh repo clone FacePrintPay/Termux-Packages ~/github_sync/FacePrintPay/Termux-Packages",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/MatrixOS",
+      "name": "MatrixOS",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/MatrixOS",
+      "hydrate_cmd": "gh repo clone FacePrintPay/MatrixOS ~/github_sync/FacePrintPay/MatrixOS",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/Apollo-11",
+      "name": "Apollo-11",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/Apollo-11",
+      "hydrate_cmd": "gh repo clone FacePrintPay/Apollo-11 ~/github_sync/FacePrintPay/Apollo-11",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/stargate-grpc-nosqlbench",
+      "name": "stargate-grpc-nosqlbench",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/stargate-grpc-nosqlbench",
+      "hydrate_cmd": "gh repo clone FacePrintPay/stargate-grpc-nosqlbench ~/github_sync/FacePrintPay/stargate-grpc-nosqlbench",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/sentinel-lens",
+      "name": "sentinel-lens",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/sentinel-lens",
+      "hydrate_cmd": "gh repo clone FacePrintPay/sentinel-lens ~/github_sync/FacePrintPay/sentinel-lens",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/https-github.com-FacePrintPay-PoRTaLed-Nasa1",
+      "name": "https-github.com-FacePrintPay-PoRTaLed-Nasa1",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/https-github.com-FacePrintPay-PoRTaLed-Nasa1",
+      "hydrate_cmd": "gh repo clone FacePrintPay/https-github.com-FacePrintPay-PoRTaLed-Nasa1 ~/github_sync/FacePrintPay/https-github.com-FacePrintPay-PoRTaLed-Nasa1",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/dynamodb-adapter",
+      "name": "dynamodb-adapter",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/dynamodb-adapter",
+      "hydrate_cmd": "gh repo clone FacePrintPay/dynamodb-adapter ~/github_sync/FacePrintPay/dynamodb-adapter",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/django-dynamic-api",
+      "name": "django-dynamic-api",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/django-dynamic-api",
+      "hydrate_cmd": "gh repo clone FacePrintPay/django-dynamic-api ~/github_sync/FacePrintPay/django-dynamic-api",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    },
+    {
+      "repo": "FacePrintPay/CodeAssist",
+      "name": "CodeAssist",
+      "local_state": "pruned_from_termux_for_storage",
+      "dependency_mode": "on_demand_git_hydrate",
+      "local_target_path": "~/github_sync/FacePrintPay/CodeAssist",
+      "hydrate_cmd": "gh repo clone FacePrintPay/CodeAssist ~/github_sync/FacePrintPay/CodeAssist",
+      "pruned_at": "2026-12-16T13:20:55Z"
+    }
+  ],
+  "updated_at": "2026-12-16T13:20:55Z"
+}
