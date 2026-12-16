@@ -1,0 +1,11 @@
+{
+  "node": "agentik",
+  "repo": "FacePrintPay/agentik",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/agentik_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 4,
+  "ts": "2026-12-16T12:58:17Z"
+}

@@ -1,0 +1,18 @@
+{
+  "service": "agentik",
+  "repo": "FacePrintPay/agentik",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_1_AGENT_SWARM",
+  "schema_role": "Autonomous planetary agent & multi-agent orchestration node.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=agentik&repo=FacePrintPay/agentik",
+  "system_graph_webview": "https://github.io?node=agentik&repo=FacePrintPay/agentik",
+  "stack": {
+    "HTML": 2
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}
