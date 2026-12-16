@@ -14,5 +14,9 @@
   "stack": {
     "HTML": 2
   },
-  "updated_at": "2026-12-16T12:58:17Z"
+  "updated_at": "2026-12-16T12:58:17Z",
+  "parental_context": {
+    "file": ".aios/parental_context.json",
+    "genesis_url": "https://aimetaverse.cloud"
+  }
 }
