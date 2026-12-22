@@ -1,0 +1,28 @@
+{
+  "repo": "FacePrintPay/agentik",
+  "stack": [
+    ".json(5)",
+    ".html(4)",
+    "no_ext(3)",
+    ".sh(2)",
+    ".gitignore(1)"
+  ],
+  "what_it_does": "Local-first AGI agent orchestration platform. Runs on your hardware. Data stays on-device.",
+  "file_count": 21,
+  "vercel_url": "https://agentik.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/downloads/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/agentik/README.md",
+    "recovered://ALL-FILES/internal_storage/Download/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/agentik/README.md",
+    "recovered://ALL-FILES/termux_home/agentik/README.md",
+    "recovered://ALL-FILES/termux_home/agentik/docs/README.md",
+    "recovered://ALL-FILES/termux_home/agentik/docs/deployment.md",
+    "recovered://ALL-FILES/termux_home/archives/agentik/agentik/README.md",
+    "recovered://ALL-FILES/termux_home/archives/agentik/agentik/docs/README.md",
+    "recovered://ALL-FILES/termux_home/archives/agentik/agentik/docs/deployment.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-archive-agentik/README.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/agentik/README.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/agentik/current/README.c25.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/agentik/current/README.md"
+  ],
+  "synced_at": "2026-12-21T21:04:54.554245"
+}
