@@ -1,16 +1,17 @@
 # agentik
 
-**Sovereign AIOS Node** • `FacePrintPay/agentik` • License: `Apache-2.0`
+agentik — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 3 verified DB capabilities and 22 tracked modules with RPA + NLP build automation.
 
-## Sovereign AIOS Vertical Integration
-- **Layer:** `LAYER_1_AGENT_SWARM` — Autonomous planetary agent & multi-agent orchestration node.
-- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=agentik&repo=FacePrintPay/agentik)
-- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=agentik&repo=FacePrintPay/agentik)
-- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
-- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/agentik_aios.ipynb` | `Dockerfile` | `vercel.json`
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-## Verified Codebase Stack (4 Files)
-`{"HTML": 2}`
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Verified Capabilities (`master_index.db`)
+| Domain | Method | Endpoint | Source |
+|---|---|---|---|
+| `agent_orchestration` | `CALL` | `http://127.0.0.1:8007` | `main.py` |
+| `agent_orchestration` | `CALL` | `http://127.0.0.1:8007` | `main.py` |
+| `agent_orchestration` | `GET` | `/api/health` | `app.py` |
